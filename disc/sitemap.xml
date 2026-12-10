@@ -1,46 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="http://localhost:3000/sitemap_style.xsl" ?>
+<?xml-stylesheet type="text/xsl" href="https://ccsf-math-108.github.io/materials-fa26/disc/sitemap_style.xsl" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>http://localhost:3000</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc01</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc01</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc02</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc02</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc03</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc03</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc04</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc04</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc05</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc05</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc06</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc06</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc07</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc07</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc09</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc09</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc10</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc10</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc11</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc11</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc12</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc12</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc13</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc13</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/disc14</loc>
+    <loc>https://ccsf-math-108.github.io/materials-fa26/disc/disc14</loc>
   </url>
 </urlset>
